@@ -1,0 +1,366 @@
+:root {
+    --color-primario: #f39c12;
+    --color-secundario: #2c3e50;
+    --color-fondo: #f8f9fa;
+    --color-texto: #333;
+    --color-blanco: #fff;
+    --color-gris: #6c757d;
+    --color-exito: #28a745;
+    --color-alerta: #ffc107;
+    --color-peligro: #dc3545;
+    --color-card-bg: #ffffff;
+    --sombra: 0 2px 5px rgba(0,0,0,0.1);
+    --borde-radio: 8px;
+    --espaciado: 1rem;
+}
+
+body.modo-oscuro {
+    --color-fondo: #1a1a2e;
+    --color-texto: #eee;
+    --color-secundario: #16213e;
+    --color-card-bg: #0f3460;
+    --color-blanco: #16213e;
+    --color-gris: #aaa;
+    --sombra: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.logo-icono {
+    font-size: 2.5rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.modo-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255,255,255,0.2);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background 0.3s;
+}
+
+.modo-btn:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+nav {
+    background-color: var(--color-card-bg);
+    box-shadow: var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: var(--borde-radio);
+    transition: all 0.3s;
+}
+
+nav a:hover, nav a.active {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.seccion {
+    display: none;
+}
+
+.seccion.activa {
+    display: block;
+}
+
+.card {
+    background-color: var(--color-card-bg);
+    border-radius: var(--borde-radio);
+    padding: 1.5rem;
+    box-shadow: var(--sombra);
+    margin-bottom: 1.5rem;
+}
+
+.card h2 {
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--color-primario);
+    padding-bottom: 0.5rem;
+}
+
+.form-grupo {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: var(--color-texto);
+}
+
+select, input {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #ddd;
+    border-radius: var(--borde-radio);
+    font-size: 1rem;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-weight: normal;
+}
+
+.checkbox-group input {
+    width: auto;
+}
+
+.btn-primario {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: var(--borde-radio);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn-primario:hover {
+    background-color: #e67e22;
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background-color: var(--color-gris);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--borde-radio);
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.resultados {
+    margin-top: 1.5rem;
+}
+
+.ruta-card {
+    background-color: var(--color-card-bg);
+    border-left: 4px solid var(--color-primario);
+    border-radius: var(--borde-radio);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s;
+}
+
+.ruta-card:hover {
+    transform: translateX(5px);
+}
+
+.ruta-tipo {
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: white;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.ruta-info {
+    margin: 0.8rem 0;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.ruta-info span {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.btn-favorito {
+    background: none;
+    border: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: var(--color-gris);
+    transition: color 0.3s;
+}
+
+.btn-favorito:hover {
+    color: var(--color-alerta);
+}
+
+.btn-favorito.activo {
+    color: var(--color-alerta);
+}
+
+.btn-eliminar {
+    background-color: var(--color-peligro);
+    color: white;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: var(--borde-radio);
+    cursor: pointer;
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.btn-eliminar:hover {
+    background-color: #c82333;
+}
+
+.favoritas-lista {
+    min-height: 200px;
+}
+
+.alertas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.alerta-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-card-bg);
+    border-radius: var(--borde-radio);
+    padding: 1rem;
+    border-left: 4px solid var(--color-alerta);
+}
+
+.alerta-info h4 {
+    margin-bottom: 0.3rem;
+}
+
+.alerta-impacto {
+    font-size: 0.8rem;
+    color: var(--color-peligro);
+}
+
+footer {
+    background-color: var(--color-secundario);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.3rem 0;
+    font-size: 0.8rem;
+}
+
+.texto-centrado {
+    text-align: center;
+    color: var(--color-gris);
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+    
+    nav a {
+        padding: 0.3rem 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .ruta-info {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+    
+    .checkbox-group {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    header h1 {
+        font-size: 1.4rem;
+    }
+    
+    .logo-icono {
+        font-size: 2rem;
+    }
+    
+    .modo-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+        top: 0.5rem;
+        right: 0.5rem;
+    }
+}

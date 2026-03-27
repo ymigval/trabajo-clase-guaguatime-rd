@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="GuaguaTime RD - Simulador de rutas y costos del transporte público en República Dominicana">
+    <title>GuaguaTime RD | Transporte Público en RD</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#f39c12">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icono">
+                <img src="imagen/bus-solid.png" alt="" width="40px">
+            </span>
+            <h1>GuaguaTime RD</h1>
+        </div>
+        <p>Simulador de rutas y costos del transporte público dominicano</p>
+
+        <button id="modo-oscuro" class="modo-btn" aria-label="Cambiar modo oscuro">
+            <img src="imagen/moon-solid.png" alt="" width="30px">
+        </button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#" class="active" data-seccion="simulador">Simulador</a></li>
+            <li><a href="#" data-seccion="favoritas">Mis Favoritas</a></li>
+            <li><a href="#" data-seccion="alertas">Alertas</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="simulador" class="seccion activa">
+            <div class="card">
+                <h2>Planifica tu viaje</h2>
+
+                <form id="form-busqueda">
+                    <div class="form-grupo">
+                        <label for="origen">Origen</label>
+                        <select id="origen" required>
+                            <option value="">Selecciona origen</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="destino">Destino</label>
+                        <select id="destino" required>
+                            <option value="">Selecciona destino</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label>Condiciones actuales</label>
+                        <div id="condiciones-checkbox" class="checkbox-group"></div>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="ordenar">Ordenar por</label>
+                        <select id="ordenar">
+                            <option value="tiempo">Tiempo (más rápido)</option>
+                            <option value="costo">Costo (más económico)</option>
+                            <option value="transbordos">Menos transbordos</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primario">Buscar Rutas </button>
+                </form>
+            </div>
+
+            <div id="resultados" class="resultados"></div>
+        </section>
+
+        <section id="favoritas" class="seccion">
+            <div class="card">
+                <h2>Mis rutas favoritas</h2>
+                <div id="lista-favoritas" class="favoritas-lista">
+                    <p class="texto-centrado">No tienes rutas favoritas guardadas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="alertas" class="seccion">
+            <div class="card">
+                <h2>Alertas del transporte</h2>
+                <div id="alertas-lista" class="alertas-lista"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 GuaguaTime RD - Simulador de transporte público dominicano</p>
+        <p> Desarrollado por Yordanis Guerrero (100337628) / Federico Tejeda Matos
+        (100586357) / Joan Manuel Pérez Tejeda (100228758)</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

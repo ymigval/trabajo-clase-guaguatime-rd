@@ -1,0 +1,104 @@
+{
+  "barrios": [
+    {"id": "gazcue", "nombre": "Gazcue"},
+    {"id": "zona-colonial", "nombre": "Zona Colonial"},
+    {"id": "villa-concordia", "nombre": "Villa Concordia"},
+    {"id": "los-rios", "nombre": "Los Rios"},
+    {"id": "ensanche-isabelita", "nombre": "Ensanche Isabelita"},
+    {"id": "bella-vista", "nombre": "Bella Vista"},
+    {"id": "ciudad-nueva", "nombre": "Ciudad Nueva"},
+    {"id": "sabana-perdida", "nombre": "Sabana Perdida"}
+  ],
+  "rutas": [
+    {
+      "id": "ruta1",
+      "origen": "gazcue",
+      "destino": "zona-colonial",
+      "tipo": "guagua",
+      "tiempo_min": 12,
+      "costo": 35,
+      "transbordos": 0
+    },
+    {
+      "id": "ruta2",
+      "origen": "gazcue",
+      "destino": "zona-colonial",
+      "tipo": "concho",
+      "tiempo_min": 8,
+      "costo": 50,
+      "transbordos": 0
+    },
+    {
+      "id": "ruta3",
+      "origen": "villa-concordia",
+      "destino": "los-rios",
+      "tipo": "guagua",
+      "tiempo_min": 20,
+      "costo": 40,
+      "transbordos": 1
+    },
+    {
+      "id": "ruta4",
+      "origen": "villa-concordia",
+      "destino": "los-rios",
+      "tipo": "motoconcho",
+      "tiempo_min": 12,
+      "costo": 60,
+      "transbordos": 0
+    },
+    {
+      "id": "ruta5",
+      "origen": "ensanche-isabelita",
+      "destino": "bella-vista",
+      "tipo": "carro-publico",
+      "tiempo_min": 25,
+      "costo": 45,
+      "transbordos": 1
+    },
+    {
+      "id": "ruta6",
+      "origen": "ensanche-isabelita",
+      "destino": "bella-vista",
+      "tipo": "guagua",
+      "tiempo_min": 30,
+      "costo": 35,
+      "transbordos": 2
+    },
+    {
+      "id": "ruta7",
+      "origen": "ciudad-nueva",
+      "destino": "sabana-perdida",
+      "tipo": "guagua",
+      "tiempo_min": 45,
+      "costo": 55,
+      "transbordos": 2
+    },
+    {
+      "id": "ruta8",
+      "origen": "ciudad-nueva",
+      "destino": "sabana-perdida",
+      "tipo": "concho",
+      "tiempo_min": 35,
+      "costo": 80,
+      "transbordos": 1
+    },
+    {
+      "id": "ruta9",
+      "origen": "bella-vista",
+      "destino": "gazcue",
+      "tipo": "guagua",
+      "tiempo_min": 18,
+      "costo": 30,
+      "transbordos": 0
+    },
+    {
+      "id": "ruta10",
+      "origen": "bella-vista",
+      "destino": "gazcue",
+      "tipo": "motoconcho",
+      "tiempo_min": 10,
+      "costo": 70,
+      "transbordos": 0
+    }
+  ]
+}

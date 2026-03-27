@@ -1,0 +1,22 @@
+{
+  "condiciones": [
+    {
+      "id": "lluvia",
+      "nombre": "Lluvia",
+      "tiempo_pct": 30,
+      "costo_extra": 10
+    },
+    {
+      "id": "hora-pico",
+      "nombre": "Hora Pico (5-7pm)",
+      "tiempo_pct": 25,
+      "costo_extra": 5
+    },
+    {
+      "id": "paro",
+      "nombre": "Paro de transporte",
+      "tiempo_pct": 200,
+      "costo_extra": 0
+    }
+  ]
+}
